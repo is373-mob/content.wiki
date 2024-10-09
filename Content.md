@@ -1,0 +1,5 @@
+- persona
+- 2 initiatives
+- 3 or 4 epics
+- 8 to 12 user stories
+- acceptance criteria that playwright verify
