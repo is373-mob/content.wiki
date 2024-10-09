@@ -1,12 +1,12 @@
-# Persona
+## Persona
 - persona
 
-# Initiatives
+## Initiatives
 - 2 initiatives
 
-# Epics
+## Epics
 - 3 or 4 epics
 
-# User Stories
+## User Stories
 - 8 to 12 user stories
 - acceptance criteria that playwright verify
